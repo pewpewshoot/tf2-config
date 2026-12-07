@@ -4,8 +4,6 @@
 
 # Quality of life mods
 - [No Water Overlay](https://gamebanana.com/mods/617873) 
-- [Recompilation of LODs](https://gamebanana.com/mods/482999)
-- [Lugermorph fix](https://gamebanana.com/mods/475780)
 
 # HUD
 - [Solarlight HUD](https://github.com/SolarLightTF2/solarlighthud-redux)
