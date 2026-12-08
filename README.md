@@ -8,5 +8,6 @@
 - [Enhanced Water](https://gamebanana.com/mods/587413)
 - [Dragon Lore](https://gamebanana.com/mods/526890)
 - [No Status Overlays](https://gamebanana.com/mods/617692)
+- [Skybox Replacement](https://gamebanana.com/mods/587207)
 # HUD
 - [Solarlight HUD](https://github.com/SolarLightTF2/solarlighthud-redux)
