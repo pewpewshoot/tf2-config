@@ -4,6 +4,9 @@
 
 # Mods
 - [Casual Preloader](https://gamebanana.com/tools/19049)
-
+- [Overhauled Animations](https://gamebanana.com/members/submissions/sublog/1655507)
+- [Enhanced Water](https://gamebanana.com/mods/587413)
+- [Dragon Lore](https://gamebanana.com/mods/526890)
+- [No Status Overlays](https://gamebanana.com/mods/617692)
 # HUD
 - [Solarlight HUD](https://github.com/SolarLightTF2/solarlighthud-redux)
